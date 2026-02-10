@@ -1,0 +1,13 @@
+{
+  "name": "render-api-proxy",
+  "version": "1.0.0",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "node-fetch": "^2.6.9"
+  }
+}
